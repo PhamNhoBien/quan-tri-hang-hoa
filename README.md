@@ -1,2 +1,3 @@
 # quan-tri-hang-hoa
-App Quản trị hàng hóa (chỉ mã giao diện, dữ liệu nằm trên máy chủ riêng có đăng nhập)
+
+© 2026 Phạm Nho Hòa - tài liệu nội bộ, cấm sao chép. Trang đăng nhập nội bộ.
